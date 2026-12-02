@@ -24,15 +24,20 @@
   </script>  
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Fuze – Free online image screenshot annotation tool</title>
+  <title>Fuze – Outil gratuit d’annotation d’images en ligne</title>
+  <link rel="canonical" href="https://fuze-image.fr/fr/">
+  <link rel="alternate" hreflang="fr" href="https://fuze-image.fr/fr/">
+  <link rel="alternate" hreflang="en" href="https://fuze-image.fr/">
+  <link rel="alternate" hreflang="x-default" href="https://fuze-image.fr/">
   <meta name="description"
-        content="Annotate images and screenshots online for free
-        Load or copy paste one or several images or screenshots
-        Add arrows, text, shapes, highlights and blur sensitive details
-        Customize your annotations with various tools like stamps, magnifier, custom colors
-        Export your images as PNG or copy it in the clipboard to reuse elsewhere
-        Save your annotated images in Fuze file to continue editing later">
-  <link rel="icon" type="image/png" href="favicon.png">  
+        content="Annotate and markup images and screenshots online for free.
+        Load or copy paste one or several images or screenshots.
+        Add arrows, callouts, text, shapes, highlights and blur sensitive details.
+        Customize your annotations with various tools like stamps, magnifier, custom colors.
+        Export your images as PNG or copy it in the clipboard to reuse elsewhere.
+        Save your annotated images in Fuze file to continue editing later.
+        Work directly in your browser, no uploads required, no account needed.">
+  <link rel="icon" type="image/png" href="/favicon.png">  
   <style>
     :root {
       --gold: #edc13a;
@@ -74,6 +79,15 @@
     }
     .navlinks { display: flex; align-items: center; gap: 30px; color: #586258; font-size: .93rem; font-weight: 650; }
     .navlinks a:hover { color: var(--green); }
+
+    .language-mobile {
+      display: none;
+      color: var(--green);
+      font-size: .82rem;
+      font-weight: 850;
+      white-space: nowrap;
+    }
+
     .btn {
       display: inline-flex; align-items: center; justify-content: center; gap: 9px;
       border: 0; border-radius: 999px; padding: 13px 21px; font-weight: 800;
@@ -251,6 +265,7 @@
       .wrap { width: min(100% - 32px, 1160px); }
       nav { min-height: 66px; }
       .navlinks { display: none; }
+      .language-mobile { display: inline-flex; }
       .nav-cta { padding: 10px 15px; font-size: .86rem; }
       .hero { padding: 55px 0 60px; }
       .hero-grid { gap: 38px; }
@@ -287,12 +302,14 @@
       <nav aria-label="Navigation principale">
         <a class="brand" href="#accueil" aria-label="Fuze, accueil"><span class="brand-mark">F</span> fuze</a>
         <div class="navlinks">
+          <a href="/" lang="en" aria-label="English version">EN</a>
           <a href="#fonctionnalites">La vidéo</a>
           <a href="#comment">Comment ça marche</a>
           <a href="#projets">Vos projets</a>
         </div>
         <!-- Remplacez #demarrer par l'URL réelle de votre application Fuze. -->
-        <a class="btn btn-dark nav-cta" href="fuze.html">Essayer Fuze <span aria-hidden="true">↗</span></a>
+        <a class="btn btn-dark nav-cta" href="/fuze.html">Essayer Fuze <span aria-hidden="true">↗</span></a>
+        <a class="language-mobile" href="/" lang="en" aria-label="English version">EN</a>
       </nav>
     </div>
   </header>
@@ -316,7 +333,7 @@
           <div class="editor">
             <div class="editor-bar"><span class="dot"></span><span class="dot"></span><span class="dot"></span><span class="editor-name">Fuze · Espace d’annotation</span></div>
             <div class="editor-body">
-              <img class="demo-screen" src="images/Fuze - Fake screen demo.png" alt="Capture d’écran de démonstration de Fuze">
+              <img class="demo-screen" src="/images/Fuze - Fake screen demo.png" alt="Capture d’écran de démonstration de Fuze">
             </div>
           </div>
           <div class="float-tag tag-two">✓ Un retour précis, tout de suite</div>
@@ -399,7 +416,7 @@
         <div class="feature-showcase">
           <article class="feature-row">
             <div class="feature-image">
-              <img src="images/Fuze - multi image.png" alt="Plusieurs images réunies dans l’espace de travail Fuze" loading="lazy">
+              <img src="/images/Fuze - multi image.png" alt="Plusieurs images réunies dans l’espace de travail Fuze" loading="lazy">
             </div>
             <div class="feature-copy">
               <h3>Travaillez avec plusieurs images</h3>
@@ -409,7 +426,7 @@
 
           <article class="feature-row">
             <div class="feature-image">
-              <img src="images/Fuze - arrows.png" alt="Exemples de flèches et d’annotations dans Fuze" loading="lazy">
+              <img src="/images/Fuze - arrows.png" alt="Exemples de flèches et d’annotations dans Fuze" loading="lazy">
             </div>
             <div class="feature-copy">
               <h3>Des flèches pour guider le regard</h3>
@@ -419,7 +436,7 @@
 
           <article class="feature-row">
             <div class="feature-image">
-              <img src="images/Fuze - shortcuts.png" alt="Raccourcis clavier disponibles dans Fuze" loading="lazy">
+              <img src="/images/Fuze - shortcuts.png" alt="Raccourcis clavier disponibles dans Fuze" loading="lazy">
             </div>
             <div class="feature-copy">
               <h3>Gagnez du temps avec les raccourcis clavier</h3>
@@ -429,27 +446,27 @@
 
           <article class="feature-row">
             <div class="feature-image">
-              <img src="images/Fuze - zoom.png" alt="Fonction de zoom de l’espace de travail Fuze" loading="lazy">
+              <img src="/images/Fuze - zoom.png" alt="Fonction de zoom de l’espace de travail Fuze" loading="lazy">
             </div>
             <div class="feature-copy">
               <h3>Zoomez pour travailler avec précision</h3>
-              <p>Ajustez le niveau de zoom pour examiner les détails ou retrouver une vue d’ensemble. Vous pouvez ainsi annoter confortablement les petites zones comme les grandes images.</p>
+              <p>Zoomez sur une zone pour la mettre en évidence. Chaque zone peut avoir sa bordure de façon indépendante. Les deux zones peuvent facilement être ajustées séparément pour définir la zone à grossir et le niveau de grossissement.</p>
             </div>
           </article>
 
           <article class="feature-row">
             <div class="feature-image">
-              <img src="images/Fuze - stamps.png" alt="Tampons et repères visuels disponibles dans Fuze" loading="lazy">
+              <img src="/images/Fuze - stamps.png" alt="Tampons et repères visuels disponibles dans Fuze" loading="lazy">
             </div>
             <div class="feature-copy">
               <h3>Ajoutez des tampons visuels</h3>
-              <p>Utilisez des repères prêts à l’emploi pour signaler rapidement une information, attirer l’attention ou rendre vos explications plus faciles à comprendre.</p>
+              <p>Créez des tampons avec votre texte personnalisé pour un effet visuel et percutant.</p>
             </div>
           </article>
 
           <article class="feature-row">
             <div class="feature-image">
-              <img src="images/Fuze - Save fuze.png" alt="Enregistrement d’un projet Fuze au format .fuze" loading="lazy">
+              <img src="/images/Fuze - Save fuze.png" alt="Enregistrement d’un projet Fuze au format .fuze" loading="lazy">
             </div>
             <div class="feature-copy">
               <h3>Enregistrez et retrouvez vos projets</h3>
@@ -467,7 +484,7 @@
           <h2>Une image. Quelques annotations. Et tout devient plus clair.</h2>
           <p>Essayez une autre façon de partager vos idées : plus visuelle, plus directe et plus facile à comprendre.</p>
           <!-- Remplacez #accueil par l'URL réelle de l'application Fuze avant publication. -->
-          <a class="btn btn-yellow" href="fuze.html">Ouvrir Fuze <span aria-hidden="true">↗</span></a>
+          <a class="btn btn-yellow" href="/fuze.html">Ouvrir Fuze <span aria-hidden="true">↗</span></a>
         </div>
       </div>
     </section>
@@ -478,9 +495,9 @@
       <a class="brand footer-brand" href="#accueil"><span class="brand-mark">F</span> fuze</a>
       <p>
         <a href="https://fuze-image.fr/">Accueil</a>
-        <a href="confidentialite.html">Confidentialité</a>
-        <a href="tarifs.html">Tarifs</a>
-        <a href="contact.html">Nous contacter</a>
+        <a href="/confidentialite.html">Confidentialité</a>
+        <a href="/tarifs.html">Tarifs</a>
+        <a href="/contact.html">Nous contacter</a>
       </p>
       <a href="#accueil">Retour en haut ↑</a>
     </div>

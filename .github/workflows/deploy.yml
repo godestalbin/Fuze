@@ -23,7 +23,6 @@ jobs:
         run: |
           git clone https://x-access-token:${GH_TOKEN}@github.com/godestalbin/godestalbin.github.io.git destination
           cp *.html destination/
-          mv destination/fuze-presentation.html destination/index.html
           cp *.css destination/
           cp *.png destination/
           cp *.txt destination/
@@ -31,6 +30,7 @@ jobs:
           cp -r js/. destination/js
           cp -r images/. destination/images
           cp -r cursors/. destination/cursors
+          cp -r fr/. destination/fr
           cd destination
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
